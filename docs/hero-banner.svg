@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Muzac banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090614" />
+      <stop offset="50%" stop-color="#120b24" />
+      <stop offset="100%" stop-color="#070914" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="16%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="62%" r="44%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="20" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="20" fill="url(#glowLeft)" />
+  <rect width="1200" height="300" rx="20" fill="url(#glowRight)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="19.25" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <line x1="96" y1="1.5" x2="1104" y2="1.5" stroke="url(#rim)" stroke-width="2" opacity="0.9" />
+
+  <rect x="42" y="141" width="8" height="28" rx="4" fill="#d946ef" opacity="0.55" /><rect x="60" y="127" width="8" height="56" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="78" y="113" width="8" height="84" rx="4" fill="#d946ef" opacity="0.55" /><rect x="96" y="132" width="8" height="46" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="114" y="106" width="8" height="98" rx="4" fill="#d946ef" opacity="0.55" /><rect x="132" y="123" width="8" height="64" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="150" y="136" width="8" height="38" rx="4" fill="#d946ef" opacity="0.55" /><rect x="1036" y="136" width="8" height="38" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="1054" y="123" width="8" height="64" rx="4" fill="#d946ef" opacity="0.55" /><rect x="1072" y="106" width="8" height="98" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="1090" y="132" width="8" height="46" rx="4" fill="#d946ef" opacity="0.55" /><rect x="1108" y="113" width="8" height="84" rx="4" fill="#06b6d4" opacity="0.55" /><rect x="1126" y="127" width="8" height="56" rx="4" fill="#d946ef" opacity="0.55" /><rect x="1144" y="141" width="8" height="28" rx="4" fill="#06b6d4" opacity="0.55" />
+
+  <text x="48" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.6">MUZAC // HI-FI</text>
+  <text x="1152" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.6">LIVE ON VERCEL</text>
+
+  <rect x="224" y="34" width="752" height="240" rx="20" fill="rgba(19,12,38,0.58)" stroke="rgba(255,255,255,0.16)" />
+  <line x1="256" y1="34.75" x2="944" y2="34.75" stroke="rgba(255,255,255,0.26)" stroke-width="1" />
+
+  <text x="600" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d946ef" letter-spacing="2.4">LIQUID GLASS · HI-FI AUDIO PWA</text>
+
+  <text x="600" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600" fill="#f8fafc" letter-spacing="0.8">Muzac</text>
+
+  <text x="600" y="182" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" fill="#cbd5e1">Lossless Audio Badges, Time-Synced Karaoke Lyrics &amp; Zero-Redirect Player</text>
+
+  <rect x="350" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#d946ef" stroke-opacity="0.46" />
+  <text x="428" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">WEB AUDIO API</text>
+  <rect x="522" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#d946ef" stroke-opacity="0.46" />
+  <text x="600" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">SYNCED LYRICS</text>
+  <rect x="694" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#d946ef" stroke-opacity="0.46" />
+  <text x="772" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">TYPESCRIPT + VITE</text>
+</svg>

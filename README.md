@@ -1,10 +1,30 @@
-# Muzac — Liquid Glass & Claymorphism Hi-Fi Music Player
+<div align="center">
+
+<img src="docs/hero-banner.svg" alt="Muzac Hi-Fi Audio Equalizer Banner" width="100%" />
+
+<br />
+<br />
+
+<a href="https://muzac.vercel.app">
+  <img src="https://img.shields.io/badge/LIVE_PLAYER-muzac.vercel.app-120b24?style=for-the-badge&logo=vercel&logoColor=06b6d4&labelColor=090614" alt="Live Muzac Deployment" />
+</a>
+<a href="https://demiurge-opus-pranshu125.vercel.app/projects/muzac">
+  <img src="https://img.shields.io/badge/SHOWCASE-Demiurge.Opus-120b24?style=for-the-badge&labelColor=090614&color=d946ef" alt="Inspect on Demiurge.Opus" />
+</a>
+<img src="https://img.shields.io/badge/TypeScript-React_Vite-120b24?style=for-the-badge&logo=typescript&logoColor=06b6d4&labelColor=090614" alt="TypeScript React Vite" />
+<a href="LICENSE">
+  <img src="https://img.shields.io/badge/License-MIT-120b24?style=for-the-badge&labelColor=090614&color=d946ef" alt="MIT License" />
+</a>
+
+</div>
+
+---
 
 **Muzac** is a progressive web music player combining the catalogs, discovery, and chart ecosystems of **Spotify**, **YouTube Music**, and **Apple Music** with a **Liquid Glass + Claymorphism Hybrid ("Liquid Clay") UI**, lossless audio badges, real-time time-synced karaoke lyrics, podcasts, music videos, and an in-app download engine with **zero redirects**.
 
 ---
 
-## 📱 Mobile App & PWA (Install on Phone)
+## Mobile App & PWA (Install on Phone)
 
 Muzac is built with full Progressive Web App (PWA) support. You can install and use it directly on your phone with zero command prompts or localhost setups:
 
@@ -22,7 +42,7 @@ Muzac is built with full Progressive Web App (PWA) support. You can install and 
 
 ---
 
-## ☁️ Deploying to Vercel (Cloud Hosting)
+## Deploying to Vercel (Cloud Hosting)
 
 The repository is configured for instantaneous Vercel deployment with frontend build and serverless API routing:
 
@@ -34,32 +54,32 @@ The repository is configured for instantaneous Vercel deployment with frontend b
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-### 1. 💧 Liquid Glass + Claymorphism ("Liquid Clay") UI
+### 1.  Liquid Glass + Claymorphism ("Liquid Clay") UI
 - **Obsidian Liquid Glass**: High-translucency frosted glass (`backdrop-filter: blur(28px) saturate(190%)`), refractive specular border highlights (`border-t border-white/22`), and dynamic ambient fluid mesh sampling album art in real time.
 - **3D Inflated Clay Geometry**: Soft dual drop shadows, smooth pill curves, and squishy tactile micro-interactions (`active:scale-[0.96]`).
 - **Responsive Mobile Layout**: Floating liquid clay mini-player with spinning artwork and a mobile bottom navigation dock.
 
-### 2. 🎤 Real-Time Synced Karaoke Lyrics (Apple Music Sing)
+### 2.  Real-Time Synced Karaoke Lyrics (Apple Music Sing)
 - Millisecond-precise time-synced lyrics powered by **LRCLIB**.
 - Auto-scrolling lyrics with glowing active-line illumination and interactive click-to-seek.
 - Apple Music Sing vocal reduction controls.
 
-### 3. 📻 YouTube Music & Seamless Video Switcher
+### 3.  YouTube Music & Seamless Video Switcher
 - **Instant Audio / Video Toggle**: Switch between **Audio Mode** and **HD Video Mode** without losing playback position (`V` hotkey).
 - **Infinite Radio / Smart Autoplay**: Plays related discovery tracks when your queue finishes.
 
-### 4. 🎵 Spotify Metadata & Curated Charts Bridge
+### 4.  Spotify Metadata & Curated Charts Bridge
 - **Zero-Login Spotify Importer**: Paste any Spotify playlist, album, or track URL to stream high-fidelity audio with zero ads.
 - Curated top charts: *Today's Top Hits, Top 50 Global, Viral 50, RapCaviar, Chill Hits, Rock Classics*.
 
-### 5. 🎙️ Integrated Podcasts Catalog
+### 5.  Integrated Podcasts Catalog
 - Curated shows (Lex Fridman, Huberman Lab, Joe Rogan, MKBHD, Darknet Diaries) with 15s skip controls and speed settings.
 
 ---
 
-## ⌨️ Desktop Keyboard Shortcuts
+## ⌨ Desktop Keyboard Shortcuts
 
 | Key | Action |
 | --- | --- |
@@ -75,7 +95,7 @@ The repository is configured for instantaneous Vercel deployment with frontend b
 
 ---
 
-## 🛠️ Local Development
+## Local Development
 
 ```bash
 # Install dependencies
